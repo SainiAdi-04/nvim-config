@@ -12,6 +12,7 @@ vim.cmd.packadd('blink.cmp')
 require('blink.cmp').setup {
   keymap = {
     preset = 'default',
+    ['<CR>'] = { 'accept', 'fallback' }
     -- default keymaps:
     -- <c-y>     accept completion
     -- <c-e>     hide menu

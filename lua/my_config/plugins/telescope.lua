@@ -12,6 +12,16 @@ end
 vim.pack.add(telescope_plugins)
 
 require('telescope').setup {
+  defaults = {
+    file_ignore_patterns = {
+      "target/",
+      "node_modules/",
+      ".git/",
+      "dist/",
+      "build/",
+      "%.lock",
+    },
+  },
   extensions = {
     ['ui-select'] = { require('telescope.themes').get_dropdown() },
   },
