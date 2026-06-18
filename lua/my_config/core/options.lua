@@ -15,3 +15,5 @@ vim.diagnostic.config({
   update_in_insert = true,   -- don't show while typing
   severity_sort = true,      -- errors before warnings
 })
+vim.opt.smartindent = true   -- auto indent based on code syntax
+vim.opt.autoindent = true    -- copy indent from current line to new line
