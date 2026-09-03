@@ -21,7 +21,7 @@ The leader key is the space bar: `<Space>`.
 
 - `<leader>sh`: search help tags
 - `<leader>sk`: search keymaps
-- `<leader>sf`: find files
+- `<leader>sf`: find files in current directory/folder
 - `<leader>ss`: open Telescope builtins
 - `<leader>sw`: search current word
 - `<leader>sg`: live grep
