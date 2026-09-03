@@ -88,6 +88,7 @@ local servers = {
   ts_ls = {},        -- typescript/javascript
   rust_analyzer = {}, -- rust
   pyright = {},      -- python
+  gopls = {},
 }
 
 vim.pack.add {
