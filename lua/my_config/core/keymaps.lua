@@ -10,3 +10,9 @@ vim.keymap.set("n", "<C-k>", "<C-w>k", { desc = "Move to upper window" })
 -- stay in indent mode when indenting in visual mode
 vim.keymap.set("v", "<", "<gv", { desc = "Indent left" })
 vim.keymap.set("v", ">", ">gv", { desc = "Indent right" })
+
+-- run current Go file
+vim.keymap.set("n", "<leader>r", function()
+    vim.cmd("split")
+    vim.cmd("terminal go run " .. vim.fn.expand("%"))
+end, { desc = "Run Go file" })
